@@ -283,7 +283,7 @@ No issues found! (ran in 82.5s)
 
 | Kondisi Query Kosong | Query Cocok (`"bulanan"`) | Query *Case-Insensitive* (`"BELANJA"`) | Query Tak Cocok (*Empty State*) |
 | --- | --- | --- | --- |
-| ![Query kosong](screenshots/1_query_kosong.jpg) | ![Query cocok](screenshots/2_query_cocok.jpg) | ![Query case-insensitive](screenshots/3_query_case_insensitive.jpg) | ![Empty state pencarian](screenshots/4_query_tak_cocok_empty_state.jpg) |
+| ![Query kosong](screenshot/1_query_kosong.jpeg) | ![Query cocok](screenshot/2_query_cocok.jpeg) | ![Query case-insensitive](screenshot/3_query_case_insensitive.jpeg) | ![Empty state pencarian](screenshot/4_query_tak_cocok_empty_state.jpeg) |
 
 - **Query Kosong**: Menampilkan seluruh 3 catatan (`tugas PCVK`, `belanja sayur`, `Belanja bulanan`) dari SQLite lokal.
 - **Query Cocok (`"bulanan"`)**: Menyaring dan hanya menampilkan catatan `Belanja bulanan`.
@@ -294,14 +294,6 @@ No issues found! (ran in 82.5s)
 
 | Hasil `flutter analyze` | Hasil `flutter test` |
 | --- | --- |
-| ![Hasil flutter analyze](screenshots/5_flutter_analyze.png) | ![Hasil flutter test](screenshots/6_flutter_test.png) |
+| ![Hasil flutter analyze](screenshot/5_flutter_analyze.png) | ![Hasil flutter test](screenshot/6_flutter_test.png) |
 
 ---
-
-## Referensi Pendukung
-
-- [Codelab Minggu 9: AI-Assisted Development / Vibe Coding](https://jti-polinema.github.io/flutter-codelab/09-minggu-9-ai-assisted-development-vibe-coding/)
-- [Flutter: Using IDEs and static analysis](https://docs.flutter.dev/tools/devtools/overview)
-- [Dart: Linter rules](https://dart.dev/tools/linter-rules)
-- [Riverpod: Getting started](https://riverpod.dev/docs/introduction/getting_started)
-
