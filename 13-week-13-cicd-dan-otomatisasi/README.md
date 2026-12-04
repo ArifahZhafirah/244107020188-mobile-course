@@ -26,7 +26,7 @@ File workflow diletakkan pada [`.github/workflows/flutter-ci.yml`](../.github/wo
 
 | Tahap / Step | Perintah / Action | Fungsi |
 | --- | --- | --- |
-| 1. Checkout & Toolchain | `actions/checkout@v4`, `actions/setup-java@v4` (Temurin 17), `subosito/flutter-action@v2` (`stable`, `cache: true`) | Menyiapkan source code, JDK 17 (sesuai `build.gradle.kts`), dan Flutter SDK dengan cache. |
+| 1. Checkout & Toolchain | `actions/checkout@v4`, `actions/setup-java@v4` (Temurin 17), `subosito/flutter-action@v2` (`3.47.8`, `stable`, `cache: true`) | Menyiapkan source code, JDK 17 (sesuai `build.gradle.kts`), dan Flutter SDK versi `3.47.8` yang konsisten dengan lokal. |
 | 2. Dependensi | `flutter pub get` | Mengunduh package pada `13-week-13-cicd-dan-otomatisasi/week5_offline_notes`. |
 | 3. Format Check | `dart format --output=none --set-exit-if-changed .` | Menggagalkan pipeline jika ada file Dart yang belum terformat rapi. |
 | 4. Analisis Statis | `flutter analyze --fatal-infos` | Memastikan nol error, nol warning, dan nol info. |
