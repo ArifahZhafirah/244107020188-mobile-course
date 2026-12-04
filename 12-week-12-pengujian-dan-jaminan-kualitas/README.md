@@ -174,11 +174,3 @@ Seluruh **28 pengujian** unit dan widget test lulus tanpa error.
 | **3. Apa perbedaan nilai yang diberikan pengujian widget dan pengujian integrasi pada fitur Anda?** | Pengujian widget memverifikasi tampilan, validasi input, dan interaksi form secara cepat dan terisolasi dengan fake repository; sedangkan pengujian integrasi memverifikasi keterhubungan seluruh alur nyata mulai dari `main()`, SQLite/DI asli, navigasi/dialog, hingga pembaruan daftar pada perangkat aktif. |
 
 ---
-
-## Referensi Pendukung
-
-- [Codelab Minggu 12: Pengujian dan Jaminan Kualitas](https://jti-polinema.github.io/flutter-codelab/12-minggu-12-testing-quality-assurance/)
-- [Testing Flutter apps](https://docs.flutter.dev/testing/overview)
-- [Introduction to widget testing](https://docs.flutter.dev/cookbook/testing/widget/introduction)
-- [Integration testing](https://docs.flutter.dev/testing/integration-tests)
-- [Dart test package](https://pub.dev/packages/test)
