@@ -149,12 +149,3 @@ Seluruh **20 pengujian** (termasuk 4 pengujian performa baru di `test/performanc
 | **4. Kapan sebaiknya optimasi premature dihindari?** | Saat bottleneck belum terbukti lewat profiling atau ketika fitur masih berupa prototipe awal dengan ukuran data sangat kecil, karena optimasi terlalu dini hanya menambah kompleksitas kode tanpa manfaat terukur. |
 
 ---
-
-## Referensi Pendukung
-
-- [Codelab Minggu 11: Optimasi Performa](https://jti-polinema.github.io/flutter-codelab/11-minggu-11-performance-optimization/)
-- [Flutter DevTools Overview](https://docs.flutter.dev/tools/devtools/overview)
-- [Flutter UI Performance](https://docs.flutter.dev/perf/rendering/ui-performance)
-- [Flutter Performance Best Practices](https://docs.flutter.dev/perf/best-practices)
-- [cached_network_image](https://pub.dev/packages/cached_network_image)
-- [Dio HTTP Client](https://pub.dev/packages/dio)
