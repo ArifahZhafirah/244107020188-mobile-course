@@ -162,7 +162,8 @@ Seluruh **14 pengujian** (unit test `ai_guardrails_test.dart`, `search_filter_te
 
 | Respons Sukses Gemini AI & Cache *(opsional bila memakai key aktif)* |
 | --- |
-| ![Respons Streaming AI](screenshots/7_chat_respons_ai.png) |
+| ![Respons Streaming AI](screenshots/7.1_chat_respons_ai.jpg) |
+| ![Respons Streaming AI](screenshots/7.2_chat_respons_ai.zip) |
 
 ### 2. Bukti Terminal (`flutter analyze` & `flutter test`)
 
