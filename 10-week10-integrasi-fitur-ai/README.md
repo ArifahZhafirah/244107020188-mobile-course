@@ -189,11 +189,3 @@ Seluruh **14 pengujian** (unit test `ai_guardrails_test.dart`, `search_filter_te
 | **4. Satu hal yang Anda pelajari tentang UX fitur AI di mobile?** | Pengguna membutuhkan umpan balik visual yang jelas saat menunggu LLM (indikator mengetik & respons bertahap), posisi notifikasi yang tidak menutupi kolom input, serta jalan keluar instan saat offline agar pengalaman tetap nyaman. |
 
 ---
-
-## Referensi Pendukung
-
-- [Codelab Minggu 10: Integrasi Fitur AI](https://jti-polinema.github.io/flutter-codelab/10-minggu-10-ai-feature-integration/)
-- [Google Gemini AI API](https://ai.google.dev/)
-- [flutter_secure_storage](https://pub.dev/packages/flutter_secure_storage)
-- [http package](https://pub.dev/packages/http)
-- [Riverpod: Getting started](https://riverpod.dev/docs/introduction/getting_started)
