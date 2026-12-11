@@ -97,7 +97,7 @@ flutter test --coverage --no-pub
 
 > Setelah folder ini dan `.github/workflows/flutter-ci.yml` di-push ke `main` (atau melalui Pull Request), lengkapi tangkapan layar berikut di folder `screenshots/`.
 
-- **Commit / Run GitHub Actions**: *(isi hash commit atau link run dari tab Actions setelah push)*
+- **Commit / Run GitHub Actions**: [`7044f0c` — Flutter CI #2 (Success)](https://github.com/ArifahZhafirah/244107020188-mobile-course/actions/runs/47397205372)
 
 | Status Run Workflow (`Actions`) | Detail Step (`format`, `analyze`, `test`, `build`) |
 | --- | --- |
@@ -105,7 +105,7 @@ flutter test --coverage --no-pub
 
 | Artefak `android-builds` (APK & AAB) | Bukti Terminal Lokal (`format`, `analyze`, `test`) |
 | --- | --- |
-| ![GitHub Actions Artifacts](screenshots/github-actions-artifacts.png) | ![Local CI Checks](screenshots/local-ci-checks.png) |
+| ![GitHub Actions Artifacts](screenshots/github-actions-artifacts.png) | ![Local CI Checks](screenshots/local-ci-checks.jpg) |
 
 ---
 
