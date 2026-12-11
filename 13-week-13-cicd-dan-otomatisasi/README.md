@@ -118,12 +118,3 @@ flutter test --coverage --no-pub
 | **3. Bagian mana yang masih perlu persetujuan atau pemeriksaan manual sebelum rilis?** | Konfigurasi *release signing* dengan keystore produksi di GitHub Secrets, review izin/konfigurasi `AndroidManifest.xml`, pengujian langsung artefak `app-release.apk` pada perangkat Android nyata, serta persetujuan rilis sebelum publikasi ke Google Play Store. |
 
 ---
-
-## Referensi Pendukung
-
-- [Codelab Minggu 13: CI/CD dan Otomatisasi](https://jti-polinema.github.io/flutter-codelab/13-minggu-13-ci-cd-automation/)
-- [GitHub Actions documentation](https://docs.github.com/actions)
-- [Continuous delivery with Flutter](https://docs.flutter.dev/deployment/cd)
-- [Build and release an Android app](https://docs.flutter.dev/deployment/android)
-- [Using secrets in GitHub Actions](https://docs.github.com/actions/security-guides/using-secrets-in-github-actions)
-- [Semantic Versioning](https://semver.org/)
